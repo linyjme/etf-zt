@@ -1,0 +1,36 @@
+== semi index, all non-high, 2020-07-01..2026-12-29 (doc: 136.68/46.67 ; 169.43/45.68 ; 167.51/42.26)
+ctrl takeover                            | ret  +136.68%  mdd 46.67%  trades  58 (win 24) | ret  +148.51%  mdd 46.45%  trades  58 (win 26)
+cand KDJ                                 | ret  +169.43%  mdd 45.68%  trades  77 (win 30) | ret  +182.22%  mdd 44.76%  trades  77 (win 32)
+no takeover                              | ret  +167.51%  mdd 42.26%  trades  94 (win 39) | ret  +174.62%  mdd 39.60%  trades  94 (win 41)
+== robot index, all non-high, 2015-07-01..2026-12-29 (doc: 55.51/45.73 ; 221.95/37.17)
+ctrl takeover                            | ret   +55.51%  mdd 45.73%  trades 112 (win 43)  +open | ret   +29.67%  mdd 47.74%  trades 112 (win 41)  +open
+cand KDJ                                 | ret  +221.95%  mdd 37.17%  trades 144 (win 54)  +open | ret  +203.45%  mdd 38.44%  trades 144 (win 53)  +open
+no takeover                              | ret  +108.14%  mdd 38.97%  trades 194 (win 74) | ret   +76.58%  mdd 37.72%  trades 194 (win 72)
+== semi ETF with csindex PE proxy (doc xushilu: V3.1 +329.96/17.57 23tr; open +299.32)
+[('2026-07-06', 3)]
+V3.1 pe from 2025-03-26                  | ret  +255.97%  mdd 17.57%  trades  21 (win 12) | ret  +236.41%  mdd 17.86%  trades  21 (win 14)
+   exits Counter({'ma': 9, 'high-green': 7, 'green': 5}) takeover days 9
+1-green pe from 2025-03-26               | ret  +250.45%  mdd 17.57%  trades  23 (win 13) | ret  +258.39%  mdd 17.86%  trades  23 (win 14)
+V3.1 pe from 2024-07-16                  | ret  +140.71%  mdd 17.57%  trades  22 (win 11) | ret  +128.84%  mdd 17.86%  trades  22 (win 14)
+   exits Counter({'ma': 9, 'high-green': 7, 'green': 6}) takeover days 9
+1-green pe from 2024-07-16               | ret  +133.61%  mdd 17.57%  trades  23 (win 11) | ret  +140.89%  mdd 17.86%  trades  23 (win 12)
+B&H (1.3449219590698696, 0.5855404438081604)
+== chip ETF with csindex PE proxy (doc: +340.19/20.49 38tr; open +312.24)
+[('2026-07-21', 3)]
+switch pe from 2022-06-13                | ret  +209.10%  mdd 36.49%  trades  36 (win 14) | ret  +192.54%  mdd 38.10%  trades  36 (win 15)
+   log Counter({'cross-in': 25, 'dead': 16, 'ma': 12, 'switch-in': 11, 'switch': 8})
+   high days 691 of 963
+switch pe from 2022-05-25                | ret  +205.46%  mdd 36.81%  trades  37 (win 13) | ret  +185.98%  mdd 39.13%  trades  37 (win 14)
+   log Counter({'cross-in': 25, 'dead': 16, 'switch-in': 12, 'ma': 12, 'switch': 9})
+   high days 701 of 963
+B&H (1.380476666190952, 0.5417341977309562)
+== comm ETF with csindex PE proxy (doc: orig +261.40/17.48 ; +MA60 +297.82/13.24 ; +KDJ +332.87/13.10)
+orig (W + high MA20) 2021-12-22          | ret  +272.79%  mdd 17.48%  trades  12 (win 7) | ret  +261.58%  mdd 16.65%  trades  12 (win 7)
++MA60 2021-12-22                         | ret  +297.82%  mdd 13.24%  trades  12 (win 7) | ret  +291.92%  mdd 15.57%  trades  12 (win 7)
++MA60+KDJ 2021-12-22                     | ret  +317.11%  mdd 13.10%  trades  12 (win 7) | ret  +306.57%  mdd 14.01%  trades  12 (win 7)
+   exits Counter({'kdj': 5, 'ma20': 5, 'ma60': 2})
+orig (W + high MA20) 2019-06-06          | ret  +200.66%  mdd 27.15%  trades  12 (win 7) | ret  +205.03%  mdd 26.96%  trades  12 (win 7)
++MA60 2019-06-06                         | ret  +246.85%  mdd 22.49%  trades  12 (win 7) | ret  +252.67%  mdd 23.09%  trades  12 (win 7)
++MA60+KDJ 2019-06-06                     | ret  +288.96%  mdd 22.56%  trades  12 (win 7) | ret  +288.85%  mdd 22.48%  trades  12 (win 7)
+   exits Counter({'kdj': 6, 'ma20': 3, 'ma60': 2, 'wdead': 1})
+B&H (0.9980019980019985, 0.6155071694105152)

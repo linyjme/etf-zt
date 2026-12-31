@@ -1,0 +1,17 @@
+### index long samples (index price fills)
+semi idx ctrl takeover(2g)                     close   +136.7%/46.7% | nextopen   +148.5%/46.5% | nextclose    +38.6%/57.1% | n=58
+semi idx cand KDJ                              close   +169.4%/45.7% | nextopen   +182.2%/44.8% | nextclose    +34.4%/53.2% | n=77
+semi idx no takeover                           close   +167.5%/42.3% | nextopen   +174.6%/39.6% | nextclose    +22.6%/52.7% | n=94
+robot idx ctrl takeover(1g)                    close    +55.5%/45.7% | nextopen    +29.7%/47.7% | nextclose     -8.7%/51.8% | n=112
+robot idx cand KDJ                             close   +221.9%/37.2% | nextopen   +203.5%/38.4% | nextclose    +66.4%/42.9% | n=144
+### ETF samples
+csi1000 D10/20/7+MA5 inout                     close    +60.6%/15.4% | nextopen    +58.2%/16.2% | nextclose    +18.4%/28.1% | n=113
+csi1000 D6/13/5+MA5 inout                      close    +69.3%/22.4% | nextopen    +63.9%/29.6% | nextclose     -5.9%/43.1% | n=173
+csi1000 D12/26/9+MA5 inout                     close    +42.1%/15.5% | nextopen    +56.0%/13.3% | nextclose    +16.9%/19.5% | n=97
+comm +MA60 (csindex PE)                        close   +297.8%/13.2% | nextopen   +291.9%/15.6% | nextclose   +236.8%/19.1% | n=12
+comm +MA60+KDJ (csindex PE)                    close   +317.1%/13.1% | nextopen   +306.6%/14.0% | nextclose   +297.7%/14.4% | n=12
+comm W+MA60 no-val 2020-2026                   close   +238.8%/22.5% | nextopen   +250.2%/23.1% | nextclose   +227.2%/25.4% | n=19
+comm W+MA60+KDJ no-val 2020-2026               close   +278.6%/22.6% | nextopen   +282.7%/22.5% | nextclose   +295.3%/20.2% | n=19
+semi ETF V3.1 2-green (csindex PE)             close   +256.0%/17.6% | nextopen   +236.4%/17.9% | nextclose   +123.6%/30.0% | n=21
+semi ETF 1-green (csindex PE)                  close   +250.4%/17.6% | nextopen   +258.4%/17.9% | nextclose   +131.4%/23.9% | n=23
+chip switch (csindex PE)                       close   +209.1%/36.5% | nextopen   +192.5%/38.1% | nextclose   +165.2%/34.7% | n=36

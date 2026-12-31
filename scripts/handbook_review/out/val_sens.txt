@@ -1,0 +1,48 @@
+##### CHIP 588200 2023-01-03..2026-12-23  (doc xushilu: +340.2/20.5, open +312.2); B&H +138/54
+csPE expanding 2022-06-13 thr60              close   +231.7%/30.3% | nopen   +223.6%/30.5% | nclose   +163.4%/35.6% | n=37
+csPE expanding 2022-06-13 thr70              close   +209.1%/36.5% | nopen   +192.5%/38.1% | nclose   +165.2%/34.7% | n=36
+csPE expanding 2022-06-13 thr80              close   +231.0%/34.7% | nopen   +198.7%/39.2% | nclose    +91.0%/43.7% | n=25
+csPE rolling250 thr60                        close   +204.7%/35.9% | nopen   +192.0%/36.3% | nclose   +110.3%/36.6% | n=41
+csPE rolling250 thr70                        close   +239.4%/38.2% | nopen   +181.0%/41.1% | nclose    +75.1%/41.1% | n=31
+csPE rolling250 thr80                        close   +227.0%/34.3% | nopen   +151.4%/38.6% | nclose    +63.6%/41.3% | n=30
+csPE rolling500 thr60                        close   +248.8%/31.5% | nopen   +271.0%/30.3% | nclose   +153.3%/36.5% | n=36
+csPE rolling500 thr70                        close   +187.6%/36.8% | nopen   +151.5%/39.1% | nclose   +105.4%/38.3% | n=42
+csPE rolling500 thr80                        close   +206.6%/34.7% | nopen   +156.9%/39.2% | nclose    +63.9%/43.7% | n=26
+hysteresis 70 in / 60 out                    close   +232.1%/31.8% | nopen   +215.6%/33.2% | nclose   +171.4%/34.7% | n=32
+hysteresis 70 in / 50 out                    close   +112.9%/40.1% | nopen   +101.2%/41.6% | nclose    +91.2%/41.6% | n=33
+min dwell 5d                                 close   +169.7%/35.3% | nopen   +138.2%/36.5% | nclose    +92.1%/38.8% | n=32
+ALWAYS daily12/26/9 + MA20 exit              close   +188.3%/25.2% | nopen   +183.9%/23.6% | nclose   +140.7%/25.3% | n=33
+ALWAYS daily12/26/9 no MA                    close   +234.9%/36.2% | nopen   +246.6%/32.1% | nclose   +164.5%/34.3% | n=33
+ALWAYS weekly12/26/9                         close    +67.7%/39.6% | nopen    +40.2%/41.4% | nclose    +13.4%/43.9% | n=9
+D12/26/9 + MA20 inout (new cross only)       close   +179.6%/25.1% | nopen   +167.2%/22.3% | nclose   +127.8%/26.8% | n=20
+D12/26/9 + MA20 exit (new cross only)        close   +188.3%/25.2% | nopen   +183.9%/23.6% | nclose   +140.7%/25.3% | n=33
+W10/20/7 + MA60 exit                         close    +70.9%/27.7% | nopen    +41.6%/26.8% | nclose    +29.2%/32.1% | n=10
+W10/20/7 + MA20,60 exit                      close    +46.1%/18.7% | nopen    +17.1%/21.4% | nclose    +21.1%/23.2% | n=10
+  -- chip index price, 2020-07-01..2022-12-30 (pre-sample, index fills)
+ALWAYS daily12/26/9 + MA20 exit              close     +9.2%/33.5% | nopen    +11.2%/34.3% | nclose     +0.1%/35.3% | n=21
+ALWAYS weekly12/26/9                         close    -26.2%/45.7% | nopen    -29.1%/46.6% | nclose    -34.4%/48.6% | n=5
+W10/20/7 + MA60 exit                         close    -16.6%/32.4% | nopen    -14.3%/32.5% | nclose    -24.8%/34.3% | n=6
+   index B&H -25.2%/52.1%
+##### SEMI 588170 2025-04-08..2026-12-23 (doc xushilu: +330.0/17.6, open +299.3); B&H +134.5/58.6
+csPE expanding 2025-03-26 thr60              close   +141.1%/17.6% | nopen   +132.4%/17.9% | nclose    +44.5%/30.0% | n=23
+csPE expanding 2025-03-26 thr70              close   +256.0%/17.6% | nopen   +236.4%/17.9% | nclose   +123.6%/30.0% | n=21
+csPE expanding 2025-03-26 thr80              close   +292.1%/17.6% | nopen   +273.4%/17.9% | nclose   +140.8%/31.9% | n=21
+csPE expanding 2024-07-16 thr60              close   +140.7%/17.6% | nopen   +128.8%/17.9% | nclose    +47.6%/30.0% | n=22
+csPE expanding 2024-07-16 thr70              close   +140.7%/17.6% | nopen   +128.8%/17.9% | nclose    +47.6%/30.0% | n=22
+csPE expanding 2024-07-16 thr80              close   +144.4%/17.6% | nopen   +139.2%/17.9% | nclose    +49.0%/30.0% | n=22
+csPE rolling250 thr60                        close   +140.7%/17.6% | nopen   +128.8%/17.9% | nclose    +47.6%/30.0% | n=22
+csPE rolling250 thr70                        close   +279.9%/17.6% | nopen   +264.3%/17.9% | nclose   +143.1%/31.9% | n=22
+csPE rolling250 thr80                        close   +275.5%/17.6% | nopen   +251.1%/17.9% | nclose   +137.7%/31.9% | n=21
+ALWAYS high: D6/13/5 red + MA5 exit          close   +138.8%/17.6% | nopen   +124.3%/17.9% | nclose    +48.6%/26.6% | n=24
+ALWAYS non-high: takeover 2-green            close   +181.1%/40.7% | nopen   +185.8%/40.7% | nclose   +108.7%/41.0% | n=12
+ALWAYS non-high + KDJ                        close   +171.3%/27.1% | nopen   +183.4%/24.0% | nclose    +84.5%/39.3% | n=18
+D6/13/5 + MA5 inout (new cross)              close   +138.8%/17.6% | nopen   +124.3%/17.9% | nclose    +48.6%/26.6% | n=24
+D10/20/7 + MA5 inout                         close    +87.5%/12.2% | nopen    +66.9%/17.6% | nclose    +33.2%/26.5% | n=17
+D12/26/9 + MA20 exit                         close    +26.9%/32.6% | nopen    +32.1%/32.4% | nclose    +61.3%/20.3% | n=15
+W10/20/7 + MA60 exit                         close    +63.0%/39.7% | nopen    +54.5%/39.4% | nclose    +80.4%/35.6% | n=4
+  -- semi index price 2020-07-01..2025-04-07 (pre-ETF, index fills)
+ALWAYS high: D6/13/5 red + MA5 exit          close    +73.5%/32.8% | nopen    +68.0%/33.2% | nclose     +8.4%/50.7% | n=85
+ALWAYS non-high: takeover 2-green            close    -18.9%/46.7% | nopen    -13.7%/46.5% | nclose    -38.6%/57.1% | n=45
+D12/26/9 + MA20 exit                         close    +15.8%/22.0% | nopen     -0.0%/27.0% | nclose    -13.3%/35.2% | n=43
+W10/20/7 + MA60 exit                         close    +22.8%/24.4% | nopen    +18.8%/23.7% | nclose     +2.7%/22.6% | n=11
+   index B&H -40.9%/67.1%
