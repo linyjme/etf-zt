@@ -1,0 +1,26 @@
+doc criterion survivors: 7 (doc says 7 incl. non-MACD sets)
+  D10/20/7+MA5 进出            score  3.61 | ETF close  +60.6/15.4 open  +58.2/16.2 nclose  +18.4/28.1 | idx05-10 close   +109 open    +66 | idx11-16 close    -11 open    -26 | pre_ok False
+  D10/20/7+MA5 仅退出           score  3.49 | ETF close  +58.1/15.4 open  +56.3/16.2 nclose  +15.5/28.1 | idx05-10 close    +84 open    +45 | idx11-16 close     -3 open    -25 | pre_ok False
+  D12/26/9+MA5 进出            score  2.71 | ETF close  +42.1/15.5 open  +56.0/13.3 nclose  +16.9/19.5 | idx05-10 close   +105 open    +55 | idx11-16 close     -4 open    -15 | pre_ok False
+  D6/13/5+MA5 进出             score  2.16 | ETF close  +69.3/22.4 open  +63.9/29.6 nclose   -5.9/43.1 | idx05-10 close   +176 open    +63 | idx11-16 close    +27 open    -11 | pre_ok False
+  W10/20/7+MA20、60 仅退出       score  1.61 | ETF close  +48.6/16.3 open  +26.2/16.3 nclose   +0.9/18.0 | idx05-10 close   +189 open   +165 | idx11-16 close    +56 open    +49 | pre_ok True
+  D6/13/5+MA5 仅退出            score  1.53 | ETF close  +54.7/24.0 open  +47.6/31.2 nclose  -15.8/45.2 | idx05-10 close   +174 open    +57 | idx11-16 close    +33 open     -8 | pre_ok False
+  W10/20/7+MA20、60 进出        score  1.16 | ETF close  +41.0/16.3 open  +18.9/16.3 nclose   -1.6/18.7 | idx05-10 close   +205 open   +180 | idx11-16 close    +56 open    +49 | pre_ok True
+survivors also profitable in both pre-ETF index segments (close & open): 2
+  W10/20/7+MA20、60 仅退出       score  1.61 | ETF close  +48.6/16.3 open  +26.2/16.3 nclose   +0.9/18.0 | idx05-10 close   +189 open   +165 | idx11-16 close    +56 open    +49 | pre_ok True
+  W10/20/7+MA20、60 进出        score  1.16 | ETF close  +41.0/16.3 open  +18.9/16.3 nclose   -1.6/18.7 | idx05-10 close   +205 open   +180 | idx11-16 close    +56 open    +49 | pre_ok True
+all sets profitable in all 4 segments both modes (ignoring ex-max):
+  W10/20/7+MA20、60 仅退出       score  1.61 | ETF close  +48.6/16.3 open  +26.2/16.3 nclose   +0.9/18.0 | idx05-10 close   +189 open   +165 | idx11-16 close    +56 open    +49 | pre_ok True
+  W10/20/7+MA20、60 进出        score  1.16 | ETF close  +41.0/16.3 open  +18.9/16.3 nclose   -1.6/18.7 | idx05-10 close   +205 open   +180 | idx11-16 close    +56 open    +49 | pre_ok True
+  D6/13/5+MA20 进出            score  0.51 | ETF close  +22.2/30.8 open  +16.9/33.0 nclose  -13.4/44.8 | idx05-10 close   +125 open    +71 | idx11-16 close    +50 open    +31 | pre_ok True
+  D10/20/7+MA60 进出           score  0.45 | ETF close  +16.9/21.8 open  +11.1/24.8 nclose   +9.9/28.6 | idx05-10 close   +334 open   +270 | idx11-16 close    +52 open    +40 | pre_ok True
+  W10/20/7+MA60 仅退出          score  0.42 | ETF close  +18.8/14.8 open   +6.8/16.1 nclose  -12.7/23.0 | idx05-10 close   +220 open   +202 | idx11-16 close    +92 open    +65 | pre_ok True
+top 8 by ETF next-open ret/mdd:
+  D12/26/9+MA5 进出            score  2.71 | ETF close  +42.1/15.5 open  +56.0/13.3 nclose  +16.9/19.5 | idx05-10 close   +105 open    +55 | idx11-16 close     -4 open    -15 | pre_ok False
+  D12/26/9+MA5 仅退出           score  2.32 | ETF close  +39.0/16.8 open  +52.3/13.9 nclose  +17.3/19.5 | idx05-10 close   +123 open    +71 | idx11-16 close     -8 open    -18 | pre_ok False
+  D10/20/7+MA5 进出            score  3.61 | ETF close  +60.6/15.4 open  +58.2/16.2 nclose  +18.4/28.1 | idx05-10 close   +109 open    +66 | idx11-16 close    -11 open    -26 | pre_ok False
+  D10/20/7+MA5 仅退出           score  3.49 | ETF close  +58.1/15.4 open  +56.3/16.2 nclose  +15.5/28.1 | idx05-10 close    +84 open    +45 | idx11-16 close     -3 open    -25 | pre_ok False
+  D6/13/5+MA5 进出             score  2.16 | ETF close  +69.3/22.4 open  +63.9/29.6 nclose   -5.9/43.1 | idx05-10 close   +176 open    +63 | idx11-16 close    +27 open    -11 | pre_ok False
+  W10/20/7+MA20、60 仅退出       score  1.61 | ETF close  +48.6/16.3 open  +26.2/16.3 nclose   +0.9/18.0 | idx05-10 close   +189 open   +165 | idx11-16 close    +56 open    +49 | pre_ok True
+  D6/13/5+MA5 仅退出            score  1.53 | ETF close  +54.7/24.0 open  +47.6/31.2 nclose  -15.8/45.2 | idx05-10 close   +174 open    +57 | idx11-16 close    +33 open     -8 | pre_ok False
+  W10/20/7+MA20、60 进出        score  1.16 | ETF close  +41.0/16.3 open  +18.9/16.3 nclose   -1.6/18.7 | idx05-10 close   +205 open   +180 | idx11-16 close    +56 open    +49 | pre_ok True

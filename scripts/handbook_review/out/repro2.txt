@@ -1,0 +1,18 @@
+515880 splits [('2026-02-03', 3), ('2026-07-06', 2)] 2019-06-06
+comm W10/20/7 pure 2020-2022       | ret   -20.67%  mdd 32.62%  trades   9 (win 3) | ret   -20.38%  mdd 33.05%  trades   9 (win 4)
+comm W10/20/7+MA60 2020-2022       | ret   +10.56%  mdd 12.99%  trades   9 (win 4) | ret   +11.74%  mdd 12.87%  trades   9 (win 4)
+comm W10/20/7 pure 2020-2026       | ret  +138.71%  mdd 32.62%  trades  19 (win 9) | ret  +141.06%  mdd 33.05%  trades  19 (win 11)
+comm W10/20/7+MA60 2020-2026       | ret  +238.81%  mdd 22.49%  trades  19 (win 10) | ret  +250.18%  mdd 23.09%  trades  19 (win 11)
+159206 splits []
+sat W10/20/7 pure                  | ret   +53.35%  mdd 21.56%  trades   2 (win 2)  +open | ret   +47.95%  mdd 23.88%  trades   2 (win 2)  +open
+sat W10/20/7+MA60                  | ret   +65.62%  mdd 19.81%  trades   3 (win 3) | ret   +59.64%  mdd 20.34%  trades   3 (win 3)
+sat W10/20/7+MA30                  | ret   +60.14%  mdd 15.52%  trades   3 (win 2) | ret   +55.15%  mdd 16.93%  trades   3 (win 2)
+sat D12/26/9+MA20 inout            | ret   +61.63%  mdd 18.20%  trades  11 (win 5) | ret   +67.72%  mdd 16.98%  trades  11 (win 6)
+159259 splits []
+g100 W10/20/7+MA30                 | ret   +30.81%  mdd 11.83%  trades   2 (win 2) | ret   +31.81%  mdd 11.83%  trades   2 (win 2)
+g100 W10/20/7+MA60                 | ret   +19.26%  mdd 19.25%  trades   2 (win 2) | ret   +19.44%  mdd 19.25%  trades   2 (win 2)
+g100 W6/13/5+MA60 inout            | ret   +32.93%  mdd 14.51%  trades   2 (win 1) | ret   +34.66%  mdd 14.65%  trades   2 (win 2)
+563300 splits []
+c2000 W6/13/5+MA20,60 exit         | ret   +12.14%  mdd  7.22%  trades  11 (win 6) | ret   +14.05%  mdd  6.51%  trades  11 (win 6)
+c2000 W12/26/9+MA20 exit           | ret   +41.27%  mdd 14.56%  trades   8 (win 4) | ret   +41.00%  mdd 14.56%  trades   8 (win 4)
+c2000 D10/20/7+MA5 inout           | ret    -4.58%  mdd 29.19%  trades  35 (win 11) | ret    +3.28%  mdd 23.36%  trades  35 (win 13)

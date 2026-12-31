@@ -1,0 +1,17 @@
+2005-01-04 2026-12-30 False
+splits [('2022-09-05', 0.36594799011164286)]
+D 6/13/5 + MA5 inout         close ret   +69.32%  mdd 22.42%  trades 173 (win 69)
+D 6/13/5 + MA5 inout         open  ret   +63.94%  mdd 29.55%  trades 173 (win 66)
+D 10/20/7 + MA5 inout        close ret   +60.62%  mdd 15.44%  trades 113 (win 41)
+D 10/20/7 + MA5 inout        open  ret   +58.25%  mdd 16.15%  trades 113 (win 42)
+D 10/20/7 + MA5 exit         close ret   +58.06%  mdd 15.44%  trades 115 (win 41)
+D 10/20/7 + MA5 exit         open  ret   +56.30%  mdd 16.15%  trades 115 (win 43)
+D 12/26/9 + MA5 inout        close ret   +42.05%  mdd 15.54%  trades  97 (win 36)
+D 12/26/9 + MA5 inout        open  ret   +56.00%  mdd 13.29%  trades  97 (win 36)
+D 10/20/7 cross only         close ret   +21.08%  mdd 36.01%  trades 115 (win 35)
+D 10/20/7 cross only         open  ret   +24.40%  mdd 35.11%  trades 115 (win 37)
+W 10/20/7 + MA20,60 exit     close ret   +48.63%  mdd 16.32%  trades  21 (win 10)
+W 10/20/7 + MA20,60 exit     open  ret   +26.19%  mdd 16.30%  trades  21 (win 7)
+W 6/13/5 + MA20,60 exit      close ret    -8.71%  mdd 15.13%  trades  40 (win 15)
+W 6/13/5 + MA20,60 exit      open  ret   -18.04%  mdd 26.08%  trades  40 (win 15)
+B&H (-0.08920720606423438, 0.5097276264591439)
