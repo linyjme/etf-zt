@@ -59,6 +59,8 @@ date,pe,source,series,retrieved_at
 
 不在估值文件里预计算分位。分位仍按各手册窗口、用前一交易日、不四舍五入。
 
+四份 Wind PE 从项目库已保存 CSV 复制而来。源文件只有 `date,pe`，没有原取数时间，因此 `retrieved_at` 写本次归档时间，四份文件共用同一时间戳。`source=wind`，`series=wind_pe`。缺日不插入假行。
+
 `pairs.csv` 列：`etf,index,handbook,index_source,etf_source,valuation_handbook,valuation_wind_file`
 
 `manifest.json` 记录每个文件的路径、来源、首末日、行数、缺日数、SHA-256、取数时间。不写密钥、token、账号。
@@ -71,7 +73,16 @@ date,pe,source,series,retrieved_at
 
 ## 当前状态
 
-本步只建目录和清单。指数日线、ETF 日线、xushilu PE 尚未重取。四份 Wind PE 尚未复制进本目录。上述序列在 `manifest.json` 里标 `NOT_FETCHED`。`index/`、`etf/`、`valuation/xushilu/`、`valuation/wind/` 目前为空目录。
+四份 Wind PE 已落入 `valuation/wind/`，标签为 Wind。指数日线、ETF 日线、xushilu PE 尚未重取，这些序列在 `manifest.json` 里仍标 `NOT_FETCHED`。`index/`、`etf/`、`valuation/xushilu/` 目前仍为空目录。
+
+| 文件 | 行数 | 首日 | 末日 | 缺日 |
+| --- | ---: | --- | --- | ---: |
+| `valuation/wind/950125.wind.pe.csv` | 432 | 2025-03-26 | 2026-12-31 | 0 |
+| `valuation/wind/980022.wind.pe.csv` | 1210 | 2021-12-23 | 2026-12-31 | 8 |
+| `valuation/wind/931160.wind.pe.csv` | 1209 | 2021-12-22 | 2026-12-31 | 10 |
+| `valuation/wind/000685.wind.pe.csv` | 1075 | 2022-06-13 | 2026-12-31 | 33 |
+
+`000685.wind.pe.csv` **不完整**。用户点名缺口和计划另列缺日仍在 `missing-days.csv`，补齐前不得当成完整序列。
 
 588200 的 2026 年 Wind 回测因积分用尽未完成。000685 Wind PE 不完整。数据和积分恢复前，该回测保持未完成。
 
