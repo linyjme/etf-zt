@@ -1,47 +1,47 @@
 series_id,date,label,note
 000685.wind.pe,2023-04-05,CLOSED,"inside user-named 000685 gap window; exchange closed, not WIND_GAP"
-000685.wind.pe,2023-04-06,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
-000685.wind.pe,2023-04-07,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
-000685.wind.pe,2023-04-10,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
-000685.wind.pe,2023-04-11,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
-000685.wind.pe,2023-04-12,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
-000685.wind.pe,2023-04-13,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
-000685.wind.pe,2023-04-14,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
-000685.wind.pe,2023-04-17,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
-000685.wind.pe,2023-04-18,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
-000685.wind.pe,2023-04-19,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
-000685.wind.pe,2023-04-20,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
-000685.wind.pe,2023-04-21,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
-000685.wind.pe,2023-04-24,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
-000685.wind.pe,2023-04-25,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
-000685.wind.pe,2023-04-26,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
-000685.wind.pe,2023-04-27,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
-000685.wind.pe,2023-04-28,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
+000685.wind.pe,2023-04-06,WIND_CREDIT_EXHAUSTED,Wind credits exhausted; 000685 PE still missing; not filled
+000685.wind.pe,2023-04-07,WIND_CREDIT_EXHAUSTED,Wind credits exhausted; 000685 PE still missing; not filled
+000685.wind.pe,2023-04-10,WIND_CREDIT_EXHAUSTED,Wind credits exhausted; 000685 PE still missing; not filled
+000685.wind.pe,2023-04-11,WIND_CREDIT_EXHAUSTED,Wind credits exhausted; 000685 PE still missing; not filled
+000685.wind.pe,2023-04-12,WIND_CREDIT_EXHAUSTED,Wind credits exhausted; 000685 PE still missing; not filled
+000685.wind.pe,2023-04-13,WIND_CREDIT_EXHAUSTED,Wind credits exhausted; 000685 PE still missing; not filled
+000685.wind.pe,2023-04-14,WIND_CREDIT_EXHAUSTED,Wind credits exhausted; 000685 PE still missing; not filled
+000685.wind.pe,2023-04-17,WIND_CREDIT_EXHAUSTED,Wind credits exhausted; 000685 PE still missing; not filled
+000685.wind.pe,2023-04-18,WIND_CREDIT_EXHAUSTED,Wind credits exhausted; 000685 PE still missing; not filled
+000685.wind.pe,2023-04-19,WIND_CREDIT_EXHAUSTED,Wind credits exhausted; 000685 PE still missing; not filled
+000685.wind.pe,2023-04-20,WIND_CREDIT_EXHAUSTED,Wind credits exhausted; 000685 PE still missing; not filled
+000685.wind.pe,2023-04-21,WIND_CREDIT_EXHAUSTED,Wind credits exhausted; 000685 PE still missing; not filled
+000685.wind.pe,2023-04-24,WIND_CREDIT_EXHAUSTED,Wind credits exhausted; 000685 PE still missing; not filled
+000685.wind.pe,2023-04-25,WIND_CREDIT_EXHAUSTED,Wind credits exhausted; 000685 PE still missing; not filled
+000685.wind.pe,2023-04-26,WIND_CREDIT_EXHAUSTED,Wind credits exhausted; 000685 PE still missing; not filled
+000685.wind.pe,2023-04-27,WIND_CREDIT_EXHAUSTED,Wind credits exhausted; 000685 PE still missing; not filled
+000685.wind.pe,2023-04-28,WIND_CREDIT_EXHAUSTED,Wind credits exhausted; 000685 PE still missing; not filled
 000685.wind.pe,2023-05-01,CLOSED,"inside user-named 000685 gap window; exchange closed, not WIND_GAP"
 000685.wind.pe,2023-05-02,CLOSED,"inside user-named 000685 gap window; exchange closed, not WIND_GAP"
 000685.wind.pe,2023-05-03,CLOSED,"inside user-named 000685 gap window; exchange closed, not WIND_GAP"
-000685.wind.pe,2023-09-25,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
-000685.wind.pe,2023-09-26,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
-000685.wind.pe,2023-09-27,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
-000685.wind.pe,2023-09-28,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
+000685.wind.pe,2023-09-25,WIND_CREDIT_EXHAUSTED,Wind credits exhausted; 000685 PE still missing; not filled
+000685.wind.pe,2023-09-26,WIND_CREDIT_EXHAUSTED,Wind credits exhausted; 000685 PE still missing; not filled
+000685.wind.pe,2023-09-27,WIND_CREDIT_EXHAUSTED,Wind credits exhausted; 000685 PE still missing; not filled
+000685.wind.pe,2023-09-28,WIND_CREDIT_EXHAUSTED,Wind credits exhausted; 000685 PE still missing; not filled
 000685.wind.pe,2023-09-29,CLOSED,"inside user-named 000685 gap window; exchange closed, not WIND_GAP"
 000685.wind.pe,2023-10-02,CLOSED,"inside user-named 000685 gap window; exchange closed, not WIND_GAP"
 000685.wind.pe,2023-10-03,CLOSED,"inside user-named 000685 gap window; exchange closed, not WIND_GAP"
 000685.wind.pe,2023-10-04,CLOSED,"inside user-named 000685 gap window; exchange closed, not WIND_GAP"
 000685.wind.pe,2023-10-05,CLOSED,"inside user-named 000685 gap window; exchange closed, not WIND_GAP"
 000685.wind.pe,2023-10-06,CLOSED,"inside user-named 000685 gap window; exchange closed, not WIND_GAP"
-000685.wind.pe,2024-07-29,WIND_GAP,plan extra 000685 gap; incomplete until filled
-000685.wind.pe,2024-07-30,WIND_GAP,plan extra 000685 gap; incomplete until filled
-000685.wind.pe,2024-07-31,WIND_GAP,plan extra 000685 gap; incomplete until filled
-000685.wind.pe,2024-12-30,WIND_GAP,plan extra 000685 gap; incomplete until filled
-000685.wind.pe,2024-12-31,WIND_GAP,plan extra 000685 gap; incomplete until filled
-000685.wind.pe,2025-10-29,WIND_GAP,plan extra 000685 gap; incomplete until filled
-000685.wind.pe,2025-10-30,WIND_GAP,plan extra 000685 gap; incomplete until filled
-000685.wind.pe,2025-10-31,WIND_GAP,plan extra 000685 gap; incomplete until filled
-000685.wind.pe,2026-08-26,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
-000685.wind.pe,2026-08-27,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
-000685.wind.pe,2026-08-28,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
-000685.wind.pe,2026-08-31,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
+000685.wind.pe,2024-07-29,WIND_CREDIT_EXHAUSTED,Wind credits exhausted; 000685 PE still missing; not filled
+000685.wind.pe,2024-07-30,WIND_CREDIT_EXHAUSTED,Wind credits exhausted; 000685 PE still missing; not filled
+000685.wind.pe,2024-07-31,WIND_CREDIT_EXHAUSTED,Wind credits exhausted; 000685 PE still missing; not filled
+000685.wind.pe,2024-12-30,WIND_CREDIT_EXHAUSTED,Wind credits exhausted; 000685 PE still missing; not filled
+000685.wind.pe,2024-12-31,WIND_CREDIT_EXHAUSTED,Wind credits exhausted; 000685 PE still missing; not filled
+000685.wind.pe,2025-10-29,WIND_CREDIT_EXHAUSTED,Wind credits exhausted; 000685 PE still missing; not filled
+000685.wind.pe,2025-10-30,WIND_CREDIT_EXHAUSTED,Wind credits exhausted; 000685 PE still missing; not filled
+000685.wind.pe,2025-10-31,WIND_CREDIT_EXHAUSTED,Wind credits exhausted; 000685 PE still missing; not filled
+000685.wind.pe,2026-08-26,WIND_CREDIT_EXHAUSTED,Wind credits exhausted; 000685 PE still missing; not filled
+000685.wind.pe,2026-08-27,WIND_CREDIT_EXHAUSTED,Wind credits exhausted; 000685 PE still missing; not filled
+000685.wind.pe,2026-08-28,WIND_CREDIT_EXHAUSTED,Wind credits exhausted; 000685 PE still missing; not filled
+000685.wind.pe,2026-08-31,WIND_CREDIT_EXHAUSTED,Wind credits exhausted; 000685 PE still missing; not filled
 931160.wind.pe,2024-06-12,WIND_GAP,2026 Wind account recorded gap
 931160.wind.pe,2024-06-13,WIND_GAP,2026 Wind account recorded gap
 931160.wind.pe,2025-04-11,WIND_GAP,2026 Wind account recorded gap
@@ -135,3 +135,9 @@ sse-szse,2026-10-02,CLOSED,SSE/SZSE closed; copied from data/monitor/market_cale
 sse-szse,2026-10-05,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
 sse-szse,2026-10-06,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
 sse-szse,2026-10-07,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+980018.cnindex,2026-12-31,INDEX_GAP,cnindex daily bars end 2026-12-30; Wind credits exhausted; no Wind file; not filled
+512100.sina,2022-09-02,ETF_GAP,SSE traded that day; Sina ETF daily has no bar; handbook says no ETF trade; not filled
+950125.xushilu.pe,2025-03-26,XUSHILU_UNAVAILABLE,xushilu source unavailable; whole series not fetched; Wind PE is not xushilu
+980022.xushilu.pe,2021-12-23,XUSHILU_UNAVAILABLE,xushilu source unavailable; whole series not fetched; Wind PE is not xushilu
+000685.xushilu.pe,2022-06-13,XUSHILU_UNAVAILABLE,xushilu source unavailable; whole series not fetched; Wind PE is not xushilu
+931160.xushilu.pe,2021-12-22,XUSHILU_UNAVAILABLE,xushilu source unavailable; whole series not fetched; Wind PE is not xushilu
