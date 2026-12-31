@@ -1,0 +1,9 @@
+etf,date,action,value,note
+588170,2026-07-06,split,1-for-3,handbook: 2026-07-06 1拆3; keep original quotes
+588200,2026-07-20,split_record,1-for-3,handbook: 2026-07-20 登记
+588200,2026-07-21,split,1-for-3,handbook: 07-21 起 1拆3; keep original quotes
+515880,2026-02-03,split,1-for-3,handbook: 2026-02-03 起 1拆3; keep original quotes
+515880,2026-07-06,split,1-for-2,handbook: 2026-07-06 起再 1拆2; keep original quotes
+512100,2022-09-02,halt_and_share_adjust,0.36555,handbook: 当日无 ETF 成交，指数照常；复牌前份额乘 0.36555
+512100,2025-01-15,cash_dividend,0.037,handbook: 每份现金分红 0.037 元; keep original quotes
+512100,2026-01-19,cash_dividend,0.041,handbook: 每份现金分红 0.041 元; keep original quotes

@@ -1,0 +1,8 @@
+etf,index,handbook,index_source,etf_source,valuation_handbook,valuation_wind_file
+588170,950125,docs/588170-macd-v3.md,csindex,sina,xushilu:950125,valuation/wind/950125.wind.pe.csv
+159530,980022,docs/159530-robotics-macd.md,cnindex,sina,xushilu:980022,valuation/wind/980022.wind.pe.csv
+588200,000685,docs/588200-star-chip-macd.md,csindex,sina,xushilu:000685,valuation/wind/000685.wind.pe.csv
+515880,931160,docs/515880-communication-macd.md,csindex,sina,xushilu:931160,valuation/wind/931160.wind.pe.csv
+159206,980018,docs/159206-satellite-macd.md,cnindex,sina,,
+512100,000852,docs/512100-csi1000-macd.md,csindex,sina,,
+159259,980080,docs/159259-growth100-macd.md,cnindex,sina,,

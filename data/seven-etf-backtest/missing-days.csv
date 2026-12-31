@@ -1,0 +1,137 @@
+series_id,date,label,note
+000685.wind.pe,2023-04-05,CLOSED,"inside user-named 000685 gap window; exchange closed, not WIND_GAP"
+000685.wind.pe,2023-04-06,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
+000685.wind.pe,2023-04-07,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
+000685.wind.pe,2023-04-10,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
+000685.wind.pe,2023-04-11,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
+000685.wind.pe,2023-04-12,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
+000685.wind.pe,2023-04-13,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
+000685.wind.pe,2023-04-14,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
+000685.wind.pe,2023-04-17,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
+000685.wind.pe,2023-04-18,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
+000685.wind.pe,2023-04-19,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
+000685.wind.pe,2023-04-20,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
+000685.wind.pe,2023-04-21,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
+000685.wind.pe,2023-04-24,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
+000685.wind.pe,2023-04-25,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
+000685.wind.pe,2023-04-26,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
+000685.wind.pe,2023-04-27,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
+000685.wind.pe,2023-04-28,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
+000685.wind.pe,2023-05-01,CLOSED,"inside user-named 000685 gap window; exchange closed, not WIND_GAP"
+000685.wind.pe,2023-05-02,CLOSED,"inside user-named 000685 gap window; exchange closed, not WIND_GAP"
+000685.wind.pe,2023-05-03,CLOSED,"inside user-named 000685 gap window; exchange closed, not WIND_GAP"
+000685.wind.pe,2023-09-25,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
+000685.wind.pe,2023-09-26,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
+000685.wind.pe,2023-09-27,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
+000685.wind.pe,2023-09-28,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
+000685.wind.pe,2023-09-29,CLOSED,"inside user-named 000685 gap window; exchange closed, not WIND_GAP"
+000685.wind.pe,2023-10-02,CLOSED,"inside user-named 000685 gap window; exchange closed, not WIND_GAP"
+000685.wind.pe,2023-10-03,CLOSED,"inside user-named 000685 gap window; exchange closed, not WIND_GAP"
+000685.wind.pe,2023-10-04,CLOSED,"inside user-named 000685 gap window; exchange closed, not WIND_GAP"
+000685.wind.pe,2023-10-05,CLOSED,"inside user-named 000685 gap window; exchange closed, not WIND_GAP"
+000685.wind.pe,2023-10-06,CLOSED,"inside user-named 000685 gap window; exchange closed, not WIND_GAP"
+000685.wind.pe,2024-07-29,WIND_GAP,plan extra 000685 gap; incomplete until filled
+000685.wind.pe,2024-07-30,WIND_GAP,plan extra 000685 gap; incomplete until filled
+000685.wind.pe,2024-07-31,WIND_GAP,plan extra 000685 gap; incomplete until filled
+000685.wind.pe,2024-12-30,WIND_GAP,plan extra 000685 gap; incomplete until filled
+000685.wind.pe,2024-12-31,WIND_GAP,plan extra 000685 gap; incomplete until filled
+000685.wind.pe,2025-10-29,WIND_GAP,plan extra 000685 gap; incomplete until filled
+000685.wind.pe,2025-10-30,WIND_GAP,plan extra 000685 gap; incomplete until filled
+000685.wind.pe,2025-10-31,WIND_GAP,plan extra 000685 gap; incomplete until filled
+000685.wind.pe,2026-08-26,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
+000685.wind.pe,2026-08-27,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
+000685.wind.pe,2026-08-28,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
+000685.wind.pe,2026-08-31,WIND_GAP,user-named 000685 gap; trading day missing Wind PE
+931160.wind.pe,2024-06-12,WIND_GAP,2026 Wind account recorded gap
+931160.wind.pe,2024-06-13,WIND_GAP,2026 Wind account recorded gap
+931160.wind.pe,2025-04-11,WIND_GAP,2026 Wind account recorded gap
+931160.wind.pe,2025-04-14,WIND_GAP,2026 Wind account recorded gap
+931160.wind.pe,2025-04-15,WIND_GAP,2026 Wind account recorded gap
+931160.wind.pe,2026-02-06,WIND_GAP,2026 Wind account recorded gap
+931160.wind.pe,2026-02-09,WIND_GAP,2026 Wind account recorded gap
+931160.wind.pe,2026-02-10,WIND_GAP,2026 Wind account recorded gap
+931160.wind.pe,2026-02-11,WIND_GAP,2026 Wind account recorded gap
+931160.wind.pe,2026-02-12,WIND_GAP,2026 Wind account recorded gap
+980022.wind.pe,2024-11-12,WIND_GAP,2026 Wind account recorded gap
+980022.wind.pe,2024-11-13,WIND_GAP,2026 Wind account recorded gap
+980022.wind.pe,2024-11-14,WIND_GAP,2026 Wind account recorded gap
+980022.wind.pe,2025-09-09,WIND_GAP,2026 Wind account recorded gap
+980022.wind.pe,2025-09-10,WIND_GAP,2026 Wind account recorded gap
+980022.wind.pe,2025-09-11,WIND_GAP,2026 Wind account recorded gap
+980022.wind.pe,2025-09-12,WIND_GAP,2026 Wind account recorded gap
+980022.wind.pe,2025-09-15,WIND_GAP,2026 Wind account recorded gap
+sse-szse,2023-01-02,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2023-01-23,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2023-01-24,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2023-01-25,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2023-01-26,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2023-01-27,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2023-04-05,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2023-05-01,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2023-05-02,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2023-05-03,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2023-06-22,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2023-06-23,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2023-09-29,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2023-10-02,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2023-10-03,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2023-10-04,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2023-10-05,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2023-10-06,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2024-01-01,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2024-02-09,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2024-02-12,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2024-02-13,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2024-02-14,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2024-02-15,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2024-02-16,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2024-04-04,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2024-04-05,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2024-05-01,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2024-05-02,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2024-05-03,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2024-06-10,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2024-09-16,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2024-09-17,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2024-10-01,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2024-10-02,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2024-10-03,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2024-10-04,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2024-10-07,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2025-01-01,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2025-01-28,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2025-01-29,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2025-01-30,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2025-01-31,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2025-02-03,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2025-02-04,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2025-04-04,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2025-05-01,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2025-05-02,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2025-05-05,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2025-06-02,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2025-10-01,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2025-10-02,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2025-10-03,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2025-10-06,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2025-10-07,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2025-10-08,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2026-01-01,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2026-01-02,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2026-02-16,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2026-02-17,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2026-02-18,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2026-02-19,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2026-02-20,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2026-02-23,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2026-04-06,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2026-05-01,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2026-05-04,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2026-05-05,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2026-06-19,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2026-09-25,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2026-10-01,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2026-10-02,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2026-10-05,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2026-10-06,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
+sse-szse,2026-10-07,CLOSED,SSE/SZSE closed; copied from data/monitor/market_calendar.json
